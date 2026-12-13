@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JKN Advising — Strategic Product Consulting for Startups</title>
+  <meta name="description" content="JKN Advising supports early-stage, mission-driven organizations with strategic product consulting, roadmapping, and coaching.">
+  <meta name="author" content="Jocey Newman">
+  <link rel="canonical" href="https://joceynewman.com/">
+
+  <!-- Social previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://joceynewman.com/">
+  <meta property="og:title" content="JKN Advising — Strategic Product Consulting for Startups">
+  <meta property="og:description" content="JKN Advising supports early-stage, mission-driven organizations with strategic product consulting, roadmapping, and coaching.">
+  <meta property="og:image" content="https://joceynewman.com/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="JKN Advising — Strategic Product Consulting for Startups">
+  <meta name="twitter:description" content="JKN Advising supports early-stage, mission-driven organizations with strategic product consulting, roadmapping, and coaching.">
+  <meta name="twitter:image" content="https://joceynewman.com/assets/img/og-image.png">
+
+  <link rel="icon" type="image/webp" href="assets/img/jkn-logo.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Marks the page as JS-enabled so scroll animations only hide content when they can reveal it -->
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Icon sprite (Lucide icons, ISC license). Reference with <svg class="icon"><use href="#i-name"/></svg> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-menu" viewBox="0 0 24 24"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol>
+    <symbol id="i-bot" viewBox="0 0 24 24"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+  </svg>
+
+  <!-- ============ Header ============ -->
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a href="#" class="brand">
+        <img src="assets/img/jkn-logo.webp" alt="" width="40" height="40">
+        <span>JKN Advising</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#expertise" class="nav-link">Expertise</a>
+        <a href="#how-it-works" class="nav-link">How It Works</a>
+        <a href="#clients" class="nav-link">Clients</a>
+        <a href="#contact" class="btn btn--primary btn--sm">Let's Talk</a>
+      </div>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="sr-only">Open menu</span>
+        <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close" aria-hidden="true" hidden><use href="#i-x"/></svg>
+      </button>
+    </nav>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <ul>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#expertise" class="nav-link">Expertise</a></li>
+        <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+        <li><a href="#clients" class="nav-link">Clients</a></li>
+        <li><a href="#contact" class="btn btn--primary btn--sm">Let's Talk</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ Hero ============ -->
+    <section class="hero">
+      <div class="deco blob blur-3xl tint-p" style="top:-5rem;right:-5rem;width:24rem;height:24rem;--a:.1"></div>
+      <div class="deco blob blur-3xl tint-a" style="bottom:-5rem;left:-5rem;width:24rem;height:24rem;--a:.15"></div>
+      <div class="deco blob blur-2xl tint-p" style="top:50%;left:50%;width:16rem;height:16rem;transform:translate(-50%,-50%);--a:.05"></div>
+      <div class="deco tint-p" style="top:3rem;right:12%;width:5rem;height:5rem;transform:rotate(12deg);border-radius:.75rem;--a:.12"></div>
+      <div class="deco tint-a" style="top:7rem;right:24%;width:3rem;height:3rem;transform:rotate(-6deg);border-radius:.5rem;--a:.2"></div>
+      <div class="deco tint-a" style="top:2rem;right:32%;width:2rem;height:2rem;transform:rotate(45deg);border-radius:.375rem;--a:.15"></div>
+      <div class="deco tint-p" style="bottom:4rem;left:8%;width:4.5rem;height:4.5rem;transform:rotate(45deg);border-radius:.75rem;--a:.1"></div>
+      <div class="deco tint-a" style="bottom:7rem;left:20%;width:2.5rem;height:2.5rem;transform:rotate(12deg);border-radius:.5rem;--a:.18"></div>
+      <div class="deco tint-p" style="bottom:2rem;left:30%;width:1.5rem;height:1.5rem;transform:rotate(-12deg);border-radius:.375rem;--a:.08"></div>
+      <div class="deco tint-p" style="top:5rem;left:6%;width:6rem;height:3.5rem;transform:rotate(-3deg);border-radius:.75rem;--a:.08"></div>
+      <div class="deco tint-a" style="bottom:3rem;right:8%;width:5rem;height:3rem;transform:rotate(6deg);border-radius:.5rem;--a:.12"></div>
+      <div class="deco tint-p" style="top:33%;right:6%;width:3.5rem;height:1.5rem;transform:rotate(12deg);border-radius:.375rem;--a:.06"></div>
+      <div class="deco tint-a" style="bottom:33%;left:4%;width:4rem;height:2rem;transform:rotate(-6deg);border-radius:.5rem;--a:.1"></div>
+      <div class="deco blob tint-a" style="top:4rem;left:15%;width:1.25rem;height:1.25rem;--a:.3"></div>
+      <div class="deco blob tint-a" style="bottom:5rem;right:18%;width:1rem;height:1rem;--a:.25"></div>
+
+      <div class="container hero-inner">
+        <h1 class="reveal">Supporting early-stage, mission-driven organizations in their <span class="text-primary">strategic initiatives</span>.</h1>
+        <p class="reveal">Fractional product leadership for startups building what's next.</p>
+        <a href="#contact" class="btn btn--primary btn--lg reveal">Let's Talk</a>
+      </div>
+    </section>
+
+    <!-- ============ About ============ -->
+    <section id="about" class="section">
+      <div class="container container--narrow">
+        <h2 class="section-title reveal">Hi, I'm Jocey 👋</h2>
+        <div class="prose">
+          <p class="reveal">I'm a product leader and entrepreneur with over a decade's experience in fast-growing startups. Whether I've been employee 3 or 300, I've seen how businesses scale with a combination of strategic acuity, customer obsession, and high-leveraged processes.</p>
+          <p class="reveal">I love working with mission-driven organizations that are tackling hard problems and answering new questions. I bring a hands-on, embedded approach that treats your goals as my own.</p>
+          <p class="reveal">AI is wired into how I work and what I advise: faster cycles, sharper prioritization, and products built to genuinely benefit from where AI is headed (not just with a feature bolted on last-minute).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Expertise ============ -->
+    <section id="expertise" class="section section--tinted">
+      <div class="deco tint-p" style="top:2.5rem;right:4%;width:3.5rem;height:3.5rem;transform:rotate(12deg);border-radius:.75rem;--a:.06"></div>
+      <div class="deco tint-a" style="bottom:3rem;left:6%;width:4rem;height:2.5rem;transform:rotate(-3deg);border-radius:.5rem;--a:.1"></div>
+
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">What I Do</h2>
+          <p class="section-lede">I specialize in helping early-stage teams build with confidence and clarity.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card reveal">
+            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-lightbulb"/></svg></div>
+            <h3>Strategy &amp; Roadmap</h3>
+            <p>Defining vision, roadmap, and go-to-market for iterative and 0→1 products.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg></div>
+            <h3>Fractional Execution</h3>
+            <p>Executing on business-critical initiatives to drive real outcomes.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></div>
+            <h3>Product Coaching</h3>
+            <p>Coaching founders and product managers to level up fast.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-bot"/></svg></div>
+            <h3>AI Leverage</h3>
+            <p>Identifying high-impact opportunities to integrate AI into new products and verticals.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-flask"/></svg></div>
+            <h3>Experimentation &amp; Funnel Analysis</h3>
+            <p>Designing experiments and leveraging data to unearth key opportunities.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-message"/></svg></div>
+            <h3>Qualitative Research</h3>
+            <p>Running user interviews and synthesis to uncover what customers truly need.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ How It Works ============ -->
+    <section id="how-it-works" class="section">
+      <div class="deco blob blur-3xl tint-p" style="top:-4rem;left:30%;width:14rem;height:14rem;--a:.06"></div>
+      <div class="deco blob blur-3xl tint-a" style="bottom:-3rem;right:25%;width:12rem;height:12rem;--a:.08"></div>
+      <div class="deco tint-p" style="top:3rem;left:8%;width:3.5rem;height:3.5rem;transform:rotate(12deg);border-radius:.75rem;--a:.08"></div>
+      <div class="deco tint-a" style="bottom:4rem;right:6%;width:2.5rem;height:2.5rem;transform:rotate(-6deg);border-radius:.5rem;--a:.12"></div>
+      <div class="deco tint-p" style="top:50%;right:3%;width:1.5rem;height:1.5rem;transform:rotate(45deg);border-radius:.375rem;--a:.06"></div>
+      <div class="deco blob tint-a" style="top:2rem;right:20%;width:1rem;height:1rem;--a:.25"></div>
+      <div class="deco tint-p" style="bottom:2rem;left:15%;width:5rem;height:2rem;transform:rotate(3deg);border-radius:.5rem;--a:.05"></div>
+      <div class="deco blob tint-p" style="bottom:25%;left:3%;width:1.25rem;height:1.25rem;--a:.1"></div>
+
+      <div class="container container--mid">
+        <div class="section-head reveal">
+          <h2 class="section-title">How It Works</h2>
+          <p class="section-lede">I work the way your team does—embedded and invested.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step reveal">
+            <div class="step-icon step-icon--p"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></div>
+            <h3>Embedded Engagements</h3>
+            <div class="step-rule step-rule--p"></div>
+            <p>My sweet spot. I join your team for <strong>6–24 months</strong>, becoming a true extension of your organization. This is where the deepest impact happens—building strategy, mentoring your team, and shipping alongside you.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-icon step-icon--a"><svg class="icon" aria-hidden="true"><use href="#i-zap"/></svg></div>
+            <h3>Project-Based Work</h3>
+            <div class="step-rule step-rule--a"></div>
+            <p>Need help with something specific? I also take on focused projects—like defining a pricing strategy, running a research sprint, or building out your first roadmap. Flexible and fast.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Clients ============ -->
+    <section id="clients" class="section section--tinted">
+      <div class="deco tint-p" style="top:2rem;right:5%;width:3.5rem;height:3.5rem;transform:rotate(12deg);border-radius:.5rem;--a:.08"></div>
+      <div class="deco tint-a" style="bottom:2rem;left:5%;width:2.5rem;height:2.5rem;transform:rotate(-6deg);border-radius:.375rem;--a:.12"></div>
+      <div class="deco tint-p" style="top:50%;left:3%;width:1.5rem;height:1.5rem;transform:rotate(45deg);border-radius:.125rem;--a:.06"></div>
+      <div class="deco tint-a" style="bottom:3.5rem;right:12%;width:4rem;height:2rem;transform:rotate(3deg);border-radius:.5rem;--a:.08"></div>
+      <div class="deco blob tint-a" style="top:3rem;left:40%;width:1rem;height:1rem;--a:.2"></div>
+      <div class="deco blob blur-3xl tint-p" style="top:-2.5rem;left:20%;width:12rem;height:12rem;--a:.05"></div>
+      <div class="deco blob blur-2xl tint-a" style="bottom:-2.5rem;right:15%;width:10rem;height:10rem;--a:.08"></div>
+
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Trusted By</h2>
+          <p class="section-lede" style="max-width:32rem">I've had the privilege of working with incredible teams.</p>
+        </div>
+
+        <!-- To add a client: drop a logo in assets/img/ and add an <li> to BOTH lists below -->
+        <div class="marquee reveal">
+          <div class="marquee-track">
+            <ul class="logo-list">
+              <li><img src="assets/img/asana.webp" alt="Asana" loading="lazy"></li>
+              <li><img src="assets/img/classkick.webp" alt="Classkick" loading="lazy"></li>
+              <li><img src="assets/img/ineedana.webp" alt="ineedana" loading="lazy"></li>
+              <li><img src="assets/img/orb.webp" alt="Orb" loading="lazy"></li>
+              <li><img src="assets/img/pika.webp" alt="Pika" loading="lazy"></li>
+              <li><img src="assets/img/workhero.webp" alt="WorkHero" loading="lazy"></li>
+              <li><img src="assets/img/attuned.webp" alt="Attuned Education Partners" loading="lazy"></li>
+            </ul>
+            <!-- Duplicate copy makes the scroll loop seamlessly; hidden from screen readers -->
+            <ul class="logo-list" aria-hidden="true">
+              <li><img src="assets/img/asana.webp" alt="" loading="lazy"></li>
+              <li><img src="assets/img/classkick.webp" alt="" loading="lazy"></li>
+              <li><img src="assets/img/ineedana.webp" alt="" loading="lazy"></li>
+              <li><img src="assets/img/orb.webp" alt="" loading="lazy"></li>
+              <li><img src="assets/img/pika.webp" alt="" loading="lazy"></li>
+              <li><img src="assets/img/workhero.webp" alt="" loading="lazy"></li>
+              <li><img src="assets/img/attuned.webp" alt="" loading="lazy"></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Contact ============ -->
+    <section id="contact" class="section contact">
+      <div class="deco blob blur-3xl tint-p" style="top:-4rem;right:-4rem;width:18rem;height:18rem;--a:.08"></div>
+      <div class="deco blob blur-3xl tint-a" style="bottom:-4rem;left:-4rem;width:16rem;height:16rem;--a:.1"></div>
+      <div class="deco tint-p" style="top:2.5rem;left:8%;width:3rem;height:3rem;transform:rotate(12deg);border-radius:.75rem;--a:.08"></div>
+      <div class="deco tint-a" style="bottom:3rem;right:6%;width:4rem;height:2.5rem;transform:rotate(-6deg);border-radius:.5rem;--a:.1"></div>
+      <div class="deco blob tint-a" style="top:5rem;right:10%;width:1.25rem;height:1.25rem;--a:.25"></div>
+      <div class="deco tint-p" style="bottom:33%;left:4%;width:1.5rem;height:1.5rem;transform:rotate(45deg);border-radius:.375rem;--a:.06"></div>
+
+      <div class="container container--tight">
+        <div class="reveal">
+          <h2 class="section-title">Let's Talk</h2>
+          <p class="section-lede">Have a project in mind or just want to explore how we could work together? I'd love to hear from you.</p>
+        </div>
+        <div class="contact-actions reveal">
+          <a href="mailto:joceykn@gmail.com" class="btn btn--primary btn--md">
+            <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email Me
+          </a>
+          <a href="https://www.linkedin.com/in/joceykn/" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--md">
+            <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>Connect on LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="site-footer">
+    <div class="deco blob blur-2xl tint-p" style="top:0;left:15%;width:8rem;height:8rem;--a:.04"></div>
+    <div class="deco blob blur-2xl tint-a" style="bottom:0;right:20%;width:6rem;height:6rem;--a:.06"></div>
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> JKN Advising. All rights reserved.</span>
+      <a href="https://www.linkedin.com/in/joceykn/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+      </a>
+    </div>
+  </footer>
+
+</body>
+</html>
