@@ -168,12 +168,16 @@
   function activateTab(tab) {
     document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
     document.querySelectorAll('section').forEach(s => s.classList.toggle('active', s.id === tab));
+    const picker = document.getElementById('view-select');
+    if (picker && picker.value !== tab) picker.value = tab;
     // Grid.js needs a visible container to measure, so render after paint.
     if (tab === 'history') requestAnimationFrame(initHistoryTab);
   }
   document.querySelectorAll('.tab-btn').forEach(btn => {
     btn.addEventListener('click', () => activateTab(btn.dataset.tab));
   });
+  // On phones a dropdown replaces the tabs.
+  document.getElementById('view-select').addEventListener('change', e => activateTab(e.target.value));
 
   /* ---------- Load ---------- */
   fetch('data.json', { cache: 'no-cache' })
