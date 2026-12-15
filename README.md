@@ -10,6 +10,7 @@ styles.css          all styling (colors are at the top in :root)
 script.js           mobile menu, fade-in on scroll, footer year (optional)
 assets/img/         logo, client logos, social preview image
 CNAME               tells GitHub Pages to serve this at joceynewman.com
+books/              book recommendations page at /books (see books/README.md)
 ```
 
 ## Preview locally
