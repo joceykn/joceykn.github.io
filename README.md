@@ -21,6 +21,7 @@ Open `index.html` in a browser, or run `python3 -m http.server` in this folder a
 
 - **Copy:** edit the text in `index.html`. Each section is marked with a `<!-- ===== Section ===== -->` comment.
 - **Colors:** change the variables at the top of `styles.css`.
+- **After any change to `styles.css`:** bump the version in `index.html` (`styles.css?v=2` → `?v=3`) so browsers load the new file instead of a cached copy.
 - **Add a client logo:** put the image in `assets/img/`, then add an `<li>` to **both** logo lists in the "Trusted By" section. The second list is a hidden copy that makes the scroll loop seamlessly.
 
 ## Publish with GitHub Pages
