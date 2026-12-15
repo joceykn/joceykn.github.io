@@ -167,6 +167,7 @@
   /* ---------- Tabs ---------- */
   function activateTab(tab) {
     document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+    document.getElementById('tab-select').value = tab;
     document.querySelectorAll('section').forEach(s => s.classList.toggle('active', s.id === tab));
     // Grid.js needs a visible container to measure, so render after paint.
     if (tab === 'history') requestAnimationFrame(initHistoryTab);
@@ -174,6 +175,8 @@
   document.querySelectorAll('.tab-btn').forEach(btn => {
     btn.addEventListener('click', () => activateTab(btn.dataset.tab));
   });
+  // Mobile uses a dropdown instead of the tab buttons (see books.css).
+  document.getElementById('tab-select').addEventListener('change', e => activateTab(e.target.value));
 
   /* ---------- Load ---------- */
   fetch('data.json', { cache: 'no-cache' })

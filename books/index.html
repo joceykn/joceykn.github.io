@@ -34,6 +34,15 @@
     <button class="tab-btn" data-tab="removed">Removed From List</button>
   </nav>
 
+  <div class="tab-select-wrap">
+    <label for="tab-select" class="visually-hidden">Section</label>
+    <select id="tab-select" class="tab-select">
+      <option value="recs">Recommendations</option>
+      <option value="history">Reading History</option>
+      <option value="removed">Removed From List</option>
+    </select>
+  </div>
+
   <section id="recs" class="active">
     <p class="status-msg" id="status">Loading…</p>
   </section>
