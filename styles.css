@@ -251,6 +251,18 @@ button { font: inherit; color: inherit; }
   line-height: 1.625;
   color: var(--muted-fg);
 }
+.text-link {
+  color: var(--primary);
+  white-space: nowrap;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: hsl(var(--primary-hsl) / 0.35);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: color 0.15s, text-decoration-color 0.15s;
+}
+.text-link:hover { color: var(--primary-hover); text-decoration-color: currentColor; }
+.link-sep { margin: 0 0.15em; color: var(--muted-fg); opacity: 0.4; }
 
 /* ---------- Expertise cards ---------- */
 .card-grid {
