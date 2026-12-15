@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Jocey's Book Recommendations</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="books.css">
+<script src="vendor/gridjs.umd.js" defer></script>
+<script src="books.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <div class="deco deco-p" aria-hidden="true"></div>
+  <div class="deco deco-a" aria-hidden="true"></div>
+
+  <header>
+    <h1>Jocey's <span class="text-primary">Book Recommendations</span></h1>
+    <div class="subtitle">Curated from your to-read list and NYT Book Review picks, matched against your 2023–2026 reading history. Maintained weekly.</div>
+    <div class="meta-row">
+      <span class="meta-pill" id="meta-recs"></span>
+      <span class="meta-pill" id="meta-read"></span>
+      <span class="meta-pill" id="meta-updated"></span>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab-btn active" data-tab="recs">Recommendations</button>
+    <button class="tab-btn" data-tab="history">Reading History</button>
+    <button class="tab-btn" data-tab="removed">Removed From List</button>
+  </nav>
+
+  <section id="recs" class="active">
+    <p class="status-msg" id="status">Loading…</p>
+  </section>
+
+  <section id="history">
+    <div id="year-tally" class="tally-row"></div>
+    <div id="history-grid"></div>
+    <div class="side-note" id="side-note" style="display:none">
+      <div class="side-note-block">
+        <h3>Couldn't finish</h3>
+        <p class="side-sub">No rating — DNF</p>
+        <div id="dnf-list"></div>
+      </div>
+      <div class="side-note-block">
+        <h3>Older favorites</h3>
+        <p class="side-sub">No specific year or rating logged</p>
+        <div id="fav-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="removed">
+    <div class="table-scroll"><table class="removed">
+      <thead><tr><th>Title</th><th>Reason Removed</th><th>Notes</th></tr></thead>
+      <tbody id="removed-body"></tbody>
+    </table></div>
+  </section>
+
+  <div class="note">Updated weekly (inbox check) and monthly (check-in) based on newly logged reads. Ratings scale: 1–4 stars.</div>
+</div>
+</body>
+</html>
