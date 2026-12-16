@@ -7,8 +7,8 @@ Personal site for JKN Advising. Plain HTML, CSS and a little JavaScript, with no
 ```
 index.html          all page content
 styles.css          all styling (colors are at the top in :root)
-script.js           mobile menu, fade-in on scroll, footer year (optional)
-assets/img/         logo, client logos, social preview image
+script.js           mobile menu, starts the Let's Talk animation on scroll, footer year (optional)
+assets/img/         block logo (also the browser-tab icon), headshot, client logos, social preview image
 CNAME               tells GitHub Pages to serve this at joceynewman.com
 books/              book recommendations page at /books (see books/README.md)
 ```
@@ -20,9 +20,10 @@ Open `index.html` in a browser, or run `python3 -m http.server` in this folder a
 ## Common edits
 
 - **Copy:** edit the text in `index.html`. Each section is marked with a `<!-- ===== Section ===== -->` comment.
-- **Colors:** change the variables at the top of `styles.css`.
-- **After any change to `styles.css`:** bump the version in `index.html` (`styles.css?v=2` → `?v=3`) so browsers load the new file instead of a cached copy.
-- **Add a client logo:** put the image in `assets/img/`, then add an `<li>` to **both** logo lists in the "Trusted By" section. The second list is a hidden copy that makes the scroll loop seamlessly.
+- **Colors and fonts:** change the variables at the top of `styles.css`. Indigo is for structure (lines, buttons), pink for what's new or in motion.
+- **After any change to `styles.css` or `script.js`:** bump the version in `index.html` (`?v=3` → `?v=4`) so browsers load the new file instead of a cached copy.
+- **Add a client logo:** put the image in `assets/img/`, then add an `<li>` to the logo list in the "Trusted By" section. Give wide wordmark logos (like Veto) `class="logo--wordmark"` so they don't look heavier than the square ones.
+- **Animations:** all of them live in the "Motion" block at the end of `styles.css`, and none run for visitors who have turned on Reduce Motion. The hero tower stacks on page load (change each block's `animation-delay` in `index.html` to retime it); the 0 → 1 → 1,000 drawing plays when Let's Talk scrolls into view; card icons move on hover (mouse devices only).
 
 ## Publish with GitHub Pages
 
