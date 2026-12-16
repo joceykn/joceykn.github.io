@@ -113,7 +113,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
 .btn--primary { background: var(--indigo); color: #fff; }
 .btn--primary:hover { background: var(--indigo-hover); }
 .btn--outline { background: #fff; color: var(--indigo); border-color: var(--indigo); }
-.btn--outline:hover { background: var(--indigo); color: #fff; }
+.btn--outline:hover { background: rgba(38, 59, 217, .08); color: var(--indigo); }
 .btn--sm { min-height: 40px; padding: 8px 20px; font-size: 15px; }
 .link-dashed {
   display: inline-flex; align-items: center; min-height: 48px; padding: 0 6px;
