@@ -249,8 +249,6 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
   padding: 10px; display: flex; align-items: center; justify-content: center;
 }
 .logo-list img { height: 64px; width: auto; border-radius: 8px; }
-.logo-list .logo--wordmark { padding: 24px 18px; }
-.logo-list .logo--wordmark img { height: 36px; border-radius: 0; }
 
 /* ---------- Contact ---------- */
 .contact-box {
@@ -336,8 +334,6 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
   .logo-list { gap: 10px; }
   .logo-list li { padding: 6px; }
   .logo-list img { height: 52px; }
-  .logo-list .logo--wordmark { padding: 17px 14px; }
-  .logo-list .logo--wordmark img { height: 30px; }
 
   .contact { padding-left: 0; padding-right: 0; }
   .contact .container { padding: 0 20px; }

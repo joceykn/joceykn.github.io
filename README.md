@@ -22,7 +22,7 @@ Open `index.html` in a browser, or run `python3 -m http.server` in this folder a
 - **Copy:** edit the text in `index.html`. Each section is marked with a `<!-- ===== Section ===== -->` comment.
 - **Colors and fonts:** change the variables at the top of `styles.css`. Indigo is for structure (lines, buttons), pink for what's new or in motion.
 - **After any change to `styles.css` or `script.js`:** bump the version in `index.html` (`?v=3` → `?v=4`) so browsers load the new file instead of a cached copy.
-- **Add a client logo:** put the image in `assets/img/`, then add an `<li>` to the logo list in the "Trusted By" section. Give wide wordmark logos (like Veto) `class="logo--wordmark"` so they don't look heavier than the square ones.
+- **Add a client logo:** put the image in `assets/img/`, then add an `<li>` to the logo list in the "Trusted By" section. Use a square image so every tile is the same size; for a wide wordmark, center it on a white square first (like `veto-square.png`).
 - **Animations:** all of them live in the "Motion" block at the end of `styles.css`, and none run for visitors who have turned on Reduce Motion. The hero tower stacks on page load (change each block's `animation-delay` in `index.html` to retime it); the 0 → 1 → 1,000 drawing plays when Let's Talk scrolls into view; card icons move on hover (mouse devices only).
 
 ## Publish with GitHub Pages
