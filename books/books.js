@@ -36,7 +36,7 @@
 
   /* ---------- Recommendations ---------- */
   function renderRecs(recs) {
-    const section = document.getElementById('recs');
+    const section = document.getElementById('recs-list');
     section.textContent = '';
     TIERS.forEach(tier => {
       const books = recs.filter(b => b.tier === tier.key);
@@ -168,16 +168,18 @@
   function activateTab(tab) {
     document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
     document.querySelectorAll('section').forEach(s => s.classList.toggle('active', s.id === tab));
-    const picker = document.getElementById('view-select');
-    if (picker && picker.value !== tab) picker.value = tab;
     // Grid.js needs a visible container to measure, so render after paint.
     if (tab === 'history') requestAnimationFrame(initHistoryTab);
   }
   document.querySelectorAll('.tab-btn').forEach(btn => {
     btn.addEventListener('click', () => activateTab(btn.dataset.tab));
   });
-  // On phones a dropdown replaces the tabs.
-  document.getElementById('view-select').addEventListener('change', e => activateTab(e.target.value));
+  // Link under the recommendations (the only way in on phones, where that tab is hidden).
+  document.querySelectorAll('.to-removed').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    activateTab('removed');
+    document.querySelector('nav.tabs').scrollIntoView({ block: 'start' });
+  }));
 
   /* ---------- Load ---------- */
   fetch('data.json', { cache: 'no-cache' })
