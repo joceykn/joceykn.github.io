@@ -14,13 +14,15 @@
 <script src="books.js" defer></script>
 </head>
 <body>
+<div class="deco-layer" aria-hidden="true">
+  <div class="deco deco-p"></div>
+  <div class="deco deco-a"></div>
+</div>
 <div class="wrap">
-  <div class="deco deco-p" aria-hidden="true"></div>
-  <div class="deco deco-a" aria-hidden="true"></div>
 
   <header>
     <h1>Jocey's <span class="text-primary">Book Recommendations</span></h1>
-    <div class="subtitle">Curated from your to-read list and NYT Book Review picks, matched against your 2023–2026 reading history. Maintained weekly.</div>
+    <div class="subtitle">Jocey's running reading list. Every pick is matched against a custom taste profile Claude built from her ratings of every book she's read since 2023, then refreshed weekly as new reads, friends' recommendations, and NYT Book Review picks come in.</div>
     <div class="meta-row">
       <span class="meta-pill" id="meta-recs"></span>
       <span class="meta-pill" id="meta-read"></span>
@@ -33,17 +35,10 @@
     <button class="tab-btn" data-tab="history">Reading History</button>
     <button class="tab-btn" data-tab="removed">Removed From List</button>
   </nav>
-  <div class="view-picker">
-    <label for="view-select" class="sr-only">Show</label>
-    <select id="view-select">
-      <option value="recs">Recommendations</option>
-      <option value="history">Reading History</option>
-      <option value="removed">Removed From List</option>
-    </select>
-  </div>
 
   <section id="recs" class="active">
-    <p class="status-msg" id="status">Loading…</p>
+    <div id="recs-list"><p class="status-msg" id="status">Loading…</p></div>
+    <p class="note">Updated based on newly logged reads and their scores. See items previously recommended but since removed <a href="#removed" class="to-removed">here</a>.</p>
   </section>
 
   <section id="history">
@@ -61,6 +56,7 @@
         <div id="fav-list"></div>
       </div>
     </div>
+    <p class="note">Ratings scale: 1–4 stars.</p>
   </section>
 
   <section id="removed">
@@ -70,7 +66,6 @@
     </table></div>
   </section>
 
-  <div class="note">Updated weekly (inbox check) and monthly (check-in) based on newly logged reads. Ratings scale: 1–4 stars.</div>
 </div>
 </body>
 </html>
