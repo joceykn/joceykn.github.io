@@ -146,10 +146,20 @@
         data, sort: true, search: true, pagination,
         language: { pagination: { previous: '← Prev', next: 'Next →', showing: 'Showing', results: () => 'books' } }
       });
+      // Show "Order read" as the active sort whenever the table draws with no sort chosen.
+      // The rows already come in reading order, so this only lights up the arrow.
+      historyGrid.on('ready', showDefaultSort);
       historyGrid.render(document.getElementById('history-grid'));
     } else {
       historyGrid.updateConfig({ data, pagination }).forceRender();
     }
+  }
+
+  function showDefaultSort() {
+    const box = document.getElementById('history-grid');
+    if (box.querySelector('.gridjs-sort-asc, .gridjs-sort-desc')) return;
+    const first = box.querySelector('th.gridjs-th button.gridjs-sort');
+    if (first) first.click();
   }
 
   function setActiveYear(year) {
