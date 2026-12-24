@@ -8,64 +8,65 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="books.css">
 <script src="vendor/gridjs.umd.js" defer></script>
 <script src="books.js" defer></script>
 </head>
 <body>
-<div class="deco-layer" aria-hidden="true">
-  <div class="deco deco-p"></div>
-  <div class="deco deco-a"></div>
+
+<header class="masthead">
+  <div class="container">
+    <p class="eyebrow">Sheet 02 / Reading list</p>
+    <h1>Jocey's book recommendations</h1>
+    <p class="intro">Jocey's running reading list. Every pick is matched against a custom taste profile Claude built from her ratings of every book she's read since 2023, then refreshed weekly as new reads, friends' recommendations, and NYT Book Review picks come in.</p>
+    <p class="stats" id="stats">&nbsp;</p>
+  </div>
+</header>
+
+<div class="tabs-bar">
+  <div class="container">
+    <nav class="tabs" aria-label="Sections">
+      <button class="active" data-tab="recs">Recommendations</button>
+      <button data-tab="history">Reading history</button>
+      <button data-tab="removed">Removed</button>
+    </nav>
+  </div>
 </div>
-<div class="wrap">
 
-  <header>
-    <h1>Jocey's <span class="text-primary">Book Recommendations</span></h1>
-    <div class="subtitle">Jocey's running reading list. Every pick is matched against a custom taste profile Claude built from her ratings of every book she's read since 2023, then refreshed weekly as new reads, friends' recommendations, and NYT Book Review picks come in.</div>
-    <div class="meta-row">
-      <span class="meta-pill" id="meta-recs"></span>
-      <span class="meta-pill" id="meta-read"></span>
-      <span class="meta-pill" id="meta-updated"></span>
-    </div>
-  </header>
+<main class="container">
 
-  <nav class="tabs">
-    <button class="tab-btn active" data-tab="recs">Recommendations</button>
-    <button class="tab-btn" data-tab="history">Reading History</button>
-    <button class="tab-btn" data-tab="removed">Removed From List</button>
-  </nav>
-
-  <section id="recs" class="active">
+  <section id="recs" class="view active">
     <div id="recs-list"><p class="status-msg" id="status">Loading…</p></div>
+    <p class="legend">450-page mark: Jocey's usual length limit</p>
     <p class="note">Updated based on newly logged reads and their scores. See items previously recommended but since removed <a href="#removed" class="to-removed">here</a>.</p>
   </section>
 
-  <section id="history">
+  <section id="history" class="view">
     <div id="year-tally" class="tally-row"></div>
     <div id="history-grid"></div>
-    <div class="side-note" id="side-note" style="display:none">
-      <div class="side-note-block">
+    <div class="side-note" id="side-note" hidden>
+      <div>
         <h3>Couldn't finish</h3>
         <p class="side-sub">No rating — DNF</p>
-        <div id="dnf-list"></div>
+        <p class="title-list" id="dnf-list"></p>
       </div>
-      <div class="side-note-block">
+      <div>
         <h3>Older favorites</h3>
         <p class="side-sub">No specific year or rating logged</p>
-        <div id="fav-list"></div>
+        <p class="title-list" id="fav-list"></p>
       </div>
     </div>
     <p class="note">Ratings scale: 1–4 stars.</p>
   </section>
 
-  <section id="removed">
-    <div class="table-scroll"><table class="removed">
-      <thead><tr><th>Title</th><th>Reason Removed</th><th>Notes</th></tr></thead>
+  <section id="removed" class="view">
+    <table class="removed">
+      <thead><tr><th>Title</th><th>Reason removed</th><th>Notes</th></tr></thead>
       <tbody id="removed-body"></tbody>
-    </table></div>
+    </table>
   </section>
 
-</div>
+</main>
 </body>
 </html>
