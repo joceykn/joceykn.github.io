@@ -124,8 +124,10 @@
 
   function filteredData(year) {
     return historyRows
-      .filter(h => year === 'all' || h.year === year)
-      .map(h => [h.year, h.title, String(h.rating), h.signal]);
+      .map((h, i) => ({ h, i }))
+      .filter(({ h }) => year === 'all' || h.year === year)
+      // First cell is "year-position" so sorting it follows the order books were read; only the year is shown.
+      .map(({ h, i }) => [h.year + '-' + String(i).padStart(3, '0'), h.title, String(h.rating), h.signal]);
   }
 
   function renderHistoryGrid(year) {
@@ -136,16 +138,28 @@
     if (!historyGrid) {
       historyGrid = new gridjs.Grid({
         columns: [
-          { name: 'Year', width: '96px' }, { name: 'Title', width: '36%' },
-          { name: 'Rating', width: '110px' }, { name: 'Signal' }
+          { name: 'Order read', width: '160px', formatter: cell => String(cell).slice(0, 4) },
+          { name: 'Title', width: '36%' },
+          { name: 'Rating', width: '110px' },
+          { name: 'Signal', sort: false }
         ],
         data, sort: true, search: true, pagination,
         language: { pagination: { previous: '← Prev', next: 'Next →', showing: 'Showing', results: () => 'books' } }
       });
+      // Show "Order read" as the active sort whenever the table draws with no sort chosen.
+      // The rows already come in reading order, so this only lights up the arrow.
+      historyGrid.on('ready', showDefaultSort);
       historyGrid.render(document.getElementById('history-grid'));
     } else {
       historyGrid.updateConfig({ data, pagination }).forceRender();
     }
+  }
+
+  function showDefaultSort() {
+    const box = document.getElementById('history-grid');
+    if (box.querySelector('.gridjs-sort-asc, .gridjs-sort-desc')) return;
+    const first = box.querySelector('th.gridjs-th button.gridjs-sort');
+    if (first) first.click();
   }
 
   function setActiveYear(year) {
