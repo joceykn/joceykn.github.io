@@ -139,7 +139,8 @@
           { name: 'Year', width: '96px' }, { name: 'Title', width: '36%' },
           { name: 'Rating', width: '110px' }, { name: 'Signal' }
         ],
-        data, sort: true, search: true, pagination
+        data, sort: true, search: true, pagination,
+        language: { pagination: { previous: '← Prev', next: 'Next →', showing: 'Showing', results: () => 'books' } }
       });
       historyGrid.render(document.getElementById('history-grid'));
     } else {
