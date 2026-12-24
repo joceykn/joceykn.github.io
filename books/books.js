@@ -132,7 +132,7 @@
     if (!window.gridjs) return;
     const data = filteredData(year);
     // Only paginate the all-years view; a single year fits on one page.
-    const pagination = (year === 'all') ? { limit: 15 } : false;
+    const pagination = (year === 'all') ? { limit: 25 } : false;
     if (!historyGrid) {
       historyGrid = new gridjs.Grid({
         columns: [
