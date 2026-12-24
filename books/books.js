@@ -124,8 +124,10 @@
 
   function filteredData(year) {
     return historyRows
-      .filter(h => year === 'all' || h.year === year)
-      .map(h => [h.year, h.title, String(h.rating), h.signal]);
+      .map((h, i) => ({ h, i }))
+      .filter(({ h }) => year === 'all' || h.year === year)
+      // First cell is "year-position" so sorting it follows the order books were read; only the year is shown.
+      .map(({ h, i }) => [h.year + '-' + String(i).padStart(3, '0'), h.title, String(h.rating), h.signal]);
   }
 
   function renderHistoryGrid(year) {
@@ -136,8 +138,10 @@
     if (!historyGrid) {
       historyGrid = new gridjs.Grid({
         columns: [
-          { name: 'Year', width: '96px' }, { name: 'Title', width: '36%' },
-          { name: 'Rating', width: '110px' }, { name: 'Signal' }
+          { name: 'Order read', width: '160px', formatter: cell => String(cell).slice(0, 4) },
+          { name: 'Title', width: '36%' },
+          { name: 'Rating', width: '110px' },
+          { name: 'Signal', sort: false }
         ],
         data, sort: true, search: true, pagination,
         language: { pagination: { previous: '← Prev', next: 'Next →', showing: 'Showing', results: () => 'books' } }

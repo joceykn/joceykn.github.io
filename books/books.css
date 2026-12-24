@@ -217,6 +217,7 @@ table.removed td.rreason { width: 20%; color: var(--muted); }
   .gridjs-table thead tr { display: flex; background: var(--tint); }
   th.gridjs-th { display: block; flex: 1 1 auto; width: auto !important; padding: 10px 12px; border: 0 !important; letter-spacing: .04em; white-space: nowrap; }
   th.gridjs-th:nth-child(2) { flex-grow: 3; }
+  th.gridjs-th:nth-child(4) { display: none; } /* Signal isn't sortable, so no label needed */
   th.gridjs-th .gridjs-th-content, th.gridjs-th-sort .gridjs-th-content { float: none; width: auto; display: inline; }
   th.gridjs-th button.gridjs-sort { float: none; display: inline-block; vertical-align: middle; width: 10px; height: 14px; margin-left: 4px; }
   tr.gridjs-tr { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 10px; row-gap: 3px;
